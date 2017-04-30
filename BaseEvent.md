@@ -1,4 +1,4 @@
-#Typescript-SimpleEvents :: BaseEvents
+# Typescript-SimpleEvents :: BaseEvents
 
 This is the base interface that all the others provided event types use.
 
@@ -14,11 +14,11 @@ export class BaseEvent<D, R> {
 }
 ```
 
-* __<D>:__ data type of the event data.
-* __<R>:__ data type of the event result.
+* __&lt;D&gt;:__ data type of the event data;
+* __&lt;R&gt;:__ data type of the event result;
 
-* __add:__  adds a callback to the invoke list and returns its handle.
-* __remove:__ removes a callback from the invoke list based on its handle.
-* __removeAll:__ clears the invoke list.
-* __getCallbacks:__ returns the current invoke list.
-* __getResult:__ calls the invoke list in order returning the first valid result. (_valid_ as in not null, not undefined, not 0 and not false)
+* __add:__  adds a callback to the invoke list and returns its handle;
+* __remove:__ removes a callback from the invoke list based on its handle;
+* __removeAll:__ clears the invoke list;
+* __getCallbacks:__ returns the current invoke list;
+* __getResult:__ calls the invoke list in order returning the first valid (as in not null, not undefined, not 0 and not false) result; if the invoke list is empty this method returns _undefined_; if the invoke list is not empty but no callback returns a valid value it will return _defaultValueOfCallback_.
