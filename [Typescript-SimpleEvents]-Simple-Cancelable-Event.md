@@ -1,4 +1,4 @@
-An event type that returns a (boolean | undefined) value allowing callback function to _cancel_ an action. 
+An event type that returns a (boolean | undefined) value allowing callback functions to _cancel_ an action. 
 
 ## Class Information
 

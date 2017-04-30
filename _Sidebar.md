@@ -8,4 +8,4 @@
 
 [Simple Cancelable Event](./[Typescript-SimpleEvents]-Simple-Cancelable-Event)
 
-Cancelable Data Event
+[Simple Cancelable Data Event](./[Typescript-SimpleEvents]-Simple-Cancelable-Data-Event)
