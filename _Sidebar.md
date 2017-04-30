@@ -2,7 +2,7 @@
 
 [Base Event](./BaseEvent)
 
-Simple Event
+[Simple Event](./SimpleEvent)
 
 Simple Data Event
 

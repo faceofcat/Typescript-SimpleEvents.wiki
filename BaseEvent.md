@@ -1,4 +1,4 @@
-# Typescript-SimpleEvents :: BaseEvents
+# Typescript-SimpleEvents :: Base Event
 
 This is the base interface that all the others provided event types use.
 
