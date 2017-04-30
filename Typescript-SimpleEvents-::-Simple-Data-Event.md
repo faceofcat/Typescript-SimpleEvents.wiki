@@ -1,5 +1,3 @@
-# Typescript-SimpleEvents :: Simple Data Event
-
 This event type provides data to its callabacks.
 
 ## Class Information
