@@ -1,6 +1,6 @@
 # Event Classes
 
-Base Event
+[Base Event](./BaseEvent.md)
 
 Simple Event
 
