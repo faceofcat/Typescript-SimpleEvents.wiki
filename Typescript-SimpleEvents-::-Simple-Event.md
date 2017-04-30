@@ -1,5 +1,3 @@
-# Typescript-SimpleEvents :: Simple Event
-
 This is the simplest type of all the provided events.
 
 ## Class Information
