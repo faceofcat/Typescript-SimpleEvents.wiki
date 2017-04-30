@@ -1,5 +1,3 @@
-# Typescript-SimpleEvents :: Base Event
-
 This is the base interface that all the others provided event types use.
 
 One could also use this to create one's own event type.
