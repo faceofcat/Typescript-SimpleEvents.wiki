@@ -6,6 +6,6 @@
 
 [Simple Data Event](./SimpleDataEvent)
 
-Cancelable Event
+[Simple Cancelable Event](./CancelableEvent)
 
 Cancelable Data Event
