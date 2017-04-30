@@ -1,5 +1,3 @@
-# Typescript-SimpleEvents :: Simple Cancelable Event
-
 An event type that returns a (boolean | undefined) value allowing callback function to _cancel_ an action. 
 
 ## Class Information
