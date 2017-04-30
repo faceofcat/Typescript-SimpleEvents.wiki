@@ -2,4 +2,4 @@
 
 ## Included Event Classes
 
-[Base Event](./BaseEvent.md) - base class used by all the other events
+[Base Event](./BaseEvent) - base class used by all the other events
