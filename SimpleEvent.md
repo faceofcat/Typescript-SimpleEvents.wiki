@@ -1,6 +1,6 @@
 # Typescript-SimpleEvents :: Simple Event
 
-This is the simplest type of all the provided events..
+This is the simplest type of all the provided events.
 
 ## Class Information
 
@@ -18,7 +18,7 @@ export class SimpleEvent extends BaseEvent<void, void> implements Event {
 }
 ```
 
-* __on:__  adds a callback to the invoke list and returns its handle;
+* __on:__ adds a callback to the invoke list and returns its handle;
 * __off:__ removes a callback from the invoke list based on its handle;
 * __trigger:__ invokes all the callback in order;
 
@@ -38,7 +38,7 @@ class EventTest {
 
 const test = new EventTest();
 test.action.on(() => { console.log('Action!'); });
-test.doAction()
+test.doAction();
 ```
 
 wil have the __output__:
