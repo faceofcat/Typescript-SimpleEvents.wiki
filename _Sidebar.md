@@ -1,6 +1,6 @@
 # Event Classes
 
-[Base Event](./BaseEvent)
+[Base Event](./Typescript-SimpleEvents---Base-Event)
 
 [Simple Event](./SimpleEvent)
 
